@@ -1,16 +1,57 @@
-# React + Vite
+# 🍽️ Eat & Split – Bill Splitting App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean and responsive React application that helps you split bills easily with your friends and track shared expenses in a simple and intuitive way.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
+🔗 https://mahmoudfattah.github.io/06-eat-n-split/ 
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📌 Features
 
-## Expanding the ESLint configuration
+- ✅ Add new friends with custom avatars  
+- ✅ Select and deselect friends smoothly  
+- ✅ Split bills instantly  
+- ✅ Track who owes whom in real time  
+- ✅ Clean, modern UI design  
+- ✅ Fully responsive on mobile and desktop  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript (ES6+)
+- useState Hook
+- Modern CSS
+- Responsive Design
+
+---
+
+## 📸 Screenshots
+
+> Add screenshots of:
+- Friends List
+- Add Friend Form
+- Split Bill Form  
+(You can upload images in GitHub and link them here)
+
+---
+
+## 🧠 What I Learned
+
+- Managing state between multiple components
+- Lifting state up in React
+- Dynamic UI updates based on user input
+- Building responsive layouts with modern CSS
+- Clean component structure and reusability
+
+---
+
+## 📦 Installation & Setup
+
+1. Clone the repository:
+```bash
+git clone https://github.com/Mahmoudfattah/06-eat-n-split.git
