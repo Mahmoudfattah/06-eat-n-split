@@ -28,17 +28,7 @@ A clean and responsive React application that helps you split bills easily with 
 - Modern CSS
 - Responsive Design
 
----
 
-## 📸 Screenshots
-
-> Add screenshots of:
-- Friends List
-- Add Friend Form
-- Split Bill Form  
-(You can upload images in GitHub and link them here)
-
----
 
 ## 🧠 What I Learned
 
