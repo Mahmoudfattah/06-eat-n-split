@@ -134,7 +134,6 @@ body {
   grid-column: 2;
   font-size: 1.5rem;
 }
-
 .sidebar li p {
   grid-row: 2;
   grid-column: 2;
@@ -143,7 +142,7 @@ body {
 }
 
 .sidebar li .button {
-  grid-row: span 2;
+  grid-row:  2;
   grid-column: 3;
   font-size: 1.2rem;
   padding-inline: 1.2rem;
@@ -248,7 +247,8 @@ form h2 {
   }
 
   .app {
-    max-width: 64rem;
+    width: 98vw;   /* 90% من عرض الشاشة */
+    max-width: 58rem;
     grid-template-columns: minmax(0, 1fr);
     row-gap: 2rem;
     padding: 1.8rem 1.6rem;
@@ -287,9 +287,12 @@ form h2 {
   }
 
   .app {
+     width: 90vw;   /* 90% من عرض الشاشة */
+    max-width: 42rem;
     padding: 1.6rem 1.4rem;
     border-radius: 18px;
     box-shadow: 0 14px 32px rgba(15, 23, 42, 0.18);
+    margin-bottom: 1rem;
   }
 
   .sidebar ul {

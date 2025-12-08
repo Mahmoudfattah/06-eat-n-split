@@ -381,7 +381,7 @@ function FormSplitBill({ splitBill, onSplitBill }) {
         onChange={(e) => setBillValue(Number(e.target.value))}
       />
 
-      <label>Your expenses</label>
+      <label>  Your expenses</label>
       <input
         type="number"
         value={paidByUser}
